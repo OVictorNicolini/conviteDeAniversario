@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor's Birthday</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.scss">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" /> <!-- AOS library for animations -->
+    
+</head>
+<body>
+    <header class="hero">   
+        <div class="container">
+            <p class="hero__text">
+                Se recebeu isso, você está sendo convidado para meu aniverário... 
+            </p>        
+            <h1 class="hero__text" data-aos="zoom-in-up" data-aos-delay="2500">Faltam apenas <span id="contador"></span></h1>
+        </div>
+    </header>
+    <section class="attraction attraction--music">
+    <div class="container">
+        <div class="attraction__details" data-aos="fade-right" data-aos-delay="700">
+            <h2 class="attraction__title">🎤 Show de Música ao Vivo</h2>
+            <p class="attraction__description">
+                Prepare-se para curtir uma banda incrível animando a noite!
+            </p>
+        </div>
+        <img class="attraction__image" src="./images/attractions/showAoVivo.jpeg" alt="Show de Música ao Vivo" data-aos="fade-right" data-aos-delay="700">
+    </div>
+    </section>
+
+    <section class="attraction attraction--candy">
+        <div class="container">
+            <div class="attraction__details" data-aos="fade-left" data-aos-delay="1000">
+                <h2 class="attraction__title">🍰 Mesa de Doces</h2>
+                <p class="attraction__description">
+                    Doces, bolos e guloseimas para todos os gostos!
+                </p>
+            </div>
+            <img class="attraction__image" src="./images/attractions/mesaDeDoces.jpg" alt="Mesa de Doces" data-aos="fade-left" data-aos-delay="1000">
+        </div>
+    </section>
+
+    <section class="attraction attraction--game">
+        <div class="container">
+            <div class="attraction__details" data-aos="fade-right" data-aos-delay="1200">
+                <h2 class="attraction__title">🎉 Brincadeiras e Jogos</h2>
+                <p class="attraction__description">
+                    Competições divertidas e prêmios especiais para os convidados!
+                </p>
+            </div>
+            <img class="attraction__image" src="./images/attractions/brincadeirasEJogos.webp" alt="Brincadeiras e Jogos" data-aos="fade-right" data-aos-delay="1200">
+        </div>
+    </section>
+    <section class="confirmation">
+    <div class="container confirmation__container" data-aos="zoom-in-up" data-aos-delay="1800">
+        <h2 class="confirmation__title">Confirme sua presença!</h2>
+        <form class="confirmation__form">
+            <input 
+                type="text" 
+                class="confirmation__input" 
+                placeholder="Digite seu nome" 
+                required
+            >
+            <button type="submit" class="confirmation__button">
+                Confirmar Presença
+            </button>
+        </form>
+    </div>
+    </section>
+    <footer class="footer footer--map">
+    <div class="container">
+        <div class="footer__info">
+            <h3 class="footer__title">Endereço da Festa</h3>
+            <p class="footer__address">
+                Rua das Alegrias, 123<br>
+                Bairro da Diversão<br>
+                Cidade Feliz - SP
+            </p>
+        </div>
+        <div class="footer__map">
+            <iframe
+                src="https://www.google.com/maps?q=Rua+das+Alegrias,+123,+Cidade+Feliz,+SP&output=embed"
+                width="100%"
+                height="250"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </div>
+    </footer>
+
+    <div class="confirmation-modal" id="confirmationModal">
+    <div class="confirmation-modal__content">
+        <h2>Sua presença foi confirmada!</h2>
+        <p>Obrigado por confirmar. Prepare-se para a festa! 🎉</p>
+        <button id="closeModal">Fechar</button>
+    </div>
+    <div class="confetti-container"></div>
+</div>
+</body>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="./scripts/main.js"></script>
+<script src="./scripts/contador.js"></script>
+
+</html>

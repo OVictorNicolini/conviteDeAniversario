@@ -1,0 +1,57 @@
+.footer {
+    background: #222;
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+
+    &--map {
+        background-image: linear-gradient(180deg, #000, #120032);
+    }
+
+    .container {
+        max-width: 960px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between; // Espaço entre texto e mapa
+        align-items: center;
+        text-align: left; // Alinha texto à esquerda
+        gap: 40px;
+    }
+
+    &__info {
+        flex: 1;
+        min-width: 240px;
+    }
+
+    &__title {
+        font-size: 28px;
+        margin-bottom: 16px;
+        color: #fff;
+    }
+
+    &__address {
+        font-size: 18px;
+        margin-bottom: 24px;
+        color: #fff;
+    }
+
+    &__map {
+        flex: 1;
+        max-width: 400px;
+        min-width: 240px;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 800px) {
+        .container {
+            flex-direction: column;
+            text-align: center;
+            gap: 24px;
+        }
+        &__map {
+            max-width: 100%;
+        }
+    }
+}

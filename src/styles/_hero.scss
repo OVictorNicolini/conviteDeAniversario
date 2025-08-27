@@ -1,0 +1,64 @@
+.hero {
+    height: 900px;
+    background-image: url(../images/heroFesta.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    padding: 0;
+
+    .container {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column; // Alinha em coluna
+        align-items: center;
+        justify-content: center;
+        z-index: 1;
+        gap: 24px; // Espaço entre frases
+    }
+
+    &::before {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: black;
+        content: '';
+        opacity: .6;
+        z-index: 0;
+    }
+
+    &__text {
+        font-size: 60px;
+        line-height: 56px;
+        font-weight: 800;
+        text-align: center;
+        color: white;
+        z-index: 2;
+        padding: 0;
+        margin: 0;
+    }
+
+    p {
+        margin-bottom: 50px;
+    }
+
+    @media (max-width: 640px) {
+        height: 400px;
+
+        &__text {
+            font-size: 22px;
+            line-height: 24px;
+            margin: 24px 0;
+        }
+
+        &__logo {
+            height: 40px;
+        }
+    }
+}
